@@ -1,0 +1,8 @@
+Experiment: fashion_mnist_gan_v1
+Epochs: 2000
+
+Final d_loss: 0.690989
+Final g_loss: 7.246279e-01
+Best g_loss:  6.398369e-01 at epoch 279
+Mean d_loss:  0.691990
+Mean g_loss:  7.268958e-01
