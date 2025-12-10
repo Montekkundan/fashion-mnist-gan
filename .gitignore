@@ -1,0 +1,19 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# TensorFlow and experiment outputs
+runs/
+__pycache__/
+*.log
+
+# Large model artifacts
+*.keras
+*.h5
+
+# Python env junk
+.env
+.venv
+*.pyc
+
+
+.DS_Store
