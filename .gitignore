@@ -9,6 +9,7 @@ __pycache__/
 # Large model artifacts
 *.keras
 *.h5
+!artifacts/models/*
 
 # Python env junk
 .env
